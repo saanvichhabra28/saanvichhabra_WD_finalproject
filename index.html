@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rise and Shine Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">☀️ Rise and Shine</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#educator">Educator</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#why">Why Us</a>
+    <a href="#trial">Book a Trial</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Rise and Shine</h1>
+  <p>Learn Today. Lead Tomorrow.</p>
+  <a class="btn" href="#trial">Book a Trial Class</a>
+</div>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>At Rise and Shine, we believe that education goes beyond textbooks and examinations. It is about developing curiosity, building confidence and nurturing a genuine understanding of the world around us.</p>
+  <p>Our approach to teaching focuses on creating a supportive and engaging learning environment where every student is encouraged to ask questions, explore ideas and reach their full academic potential.</p>
+  <p>Whether it is strengthening fundamental concepts or preparing for important board examinations, we strive to make learning meaningful, structured and enjoyable.</p>
+  <div class="box"><b>Our Mission:</b> To empower students with knowledge, confidence and the skills they need to excel, both inside and outside the classroom.</div>
+  <p><b>Start your learning journey with Rise and Shine!</b></p>
+</section>
+
+<section id="educator">
+  <h2>A Note from the Educator</h2>
+  <div class="box quote">
+    <p>“Education is not simply about learning what is written in books; it is about developing the ability to think, question, understand and grow.</p>
+    <p>I believe that every student has a unique learning journey, and the right guidance can make all the difference. My approach to teaching revolves around conceptual clarity, individual attention and consistent academic development. At Rise and Shine, I aim to create an environment where students feel comfortable expressing their doubts, exploring new perspectives and discovering their strengths. My goal is not just to help students achieve good grades, but also to instil confidence, discipline and a lifelong appreciation for learning.</p>
+    <p>Because every bright future begins with the right foundation.”</p>
+  </div>
+</section>
+
+<section id="subjects">
+  <h2>Our Academic Programmes</h2>
+  <p>We offer structured academic guidance for students from Classes IX to XII, with a focus on strengthening subject knowledge, improving academic performance and developing a deeper understanding of concepts.</p>
+  <div class="cols">
+    <div class="box">
+      <h3>Classes IX – X</h3>
+      <p>Our programmes focus on strengthening the fundamentals across core academic subjects. Special emphasis is placed on conceptual understanding, regular practice and preparation for school assessments and board examinations.</p>
+      <b>Subjects offered:</b><br>
+      <span class="tag">English</span><span class="tag">Hindi</span><span class="tag">Mathematics</span><span class="tag">Science</span><span class="tag">Social Science</span>
+    </div>
+    <div class="box">
+      <h3>Classes XI – XII</h3>
+      <p>The senior secondary programme is designed to help students develop analytical thinking, subject-specific knowledge and a deeper understanding of their chosen disciplines.</p>
+      <b>Subjects offered:</b><br>
+      <span class="tag">English</span><span class="tag">Psychology</span><span class="tag">History</span><span class="tag">Political Science</span>
+    </div>
+  </div>
+  <p>Our teaching methodology combines detailed explanations, practical examples, regular assessments and personalised academic guidance to ensure that students progress with confidence.</p>
+</section>
+
+<section id="why">
+  <h2>The Rise and Shine Advantage</h2>
+  <p><b>More Than Just Tuition. A Better Way to Learn.</b></p>
+  <p>At Rise and Shine, we believe that effective learning goes beyond classroom teaching. Our approach combines interactive learning, consistent practice and personalised guidance to ensure holistic academic development.</p>
+  <h3>What Makes Us Different?</h3>
+  <div class="cols">
+    <div class="box"><b>📝 Regular Knowledge Quizzes</b><br>Frequent quizzes to reinforce concepts, test understanding and keep students engaged.</div>
+    <div class="box"><b>📚 Weekly Assignments</b><br>Structured assignments and submissions to encourage consistency and independent learning.</div>
+    <div class="box"><b>💡 Concept-Based Teaching</b><br>Focus on understanding concepts rather than rote memorisation.</div>
+    <div class="box"><b>📈 Continuous Progress Monitoring</b><br>Regular assessments and feedback to track academic improvement.</div>
+    <div class="box"><b>🤝 Personalised Attention</b><br>Individual guidance to address learning gaps and cater to each student’s academic needs.</div>
+    <div class="box"><b>🎯 Exam-Oriented Preparation</b><br>Revision sessions, practice papers and mock assessments to build examination confidence.</div>
+  </div>
+  <div class="box philosophy">
+    <h3>Our Philosophy</h3>
+    <b>Learn. Practise. Assess. Improve.</b>
+    <p>We believe that consistency creates confidence, and confidence leads to excellence.</p>
+  </div>
+</section>
+
+<section id="trial">
+  <h2>Book a Trial Class</h2>
+  <p>Fill in the short form below and we will get in touch to schedule your trial class.</p>
+  <div class="box">
+    <form id="trialForm" novalidate>
+      <label for="name">Student’s Name</label>
+      <input type="text" id="name" placeholder="Enter full name">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="10-digit mobile number" maxlength="10">
+
+      <label for="cls">Class</label>
+      <select id="cls">
+        <option value="">Select class</option>
+        <option value="9">IX</option>
+        <option value="10">X</option>
+        <option value="11">XI</option>
+        <option value="12">XII</option>
+      </select>
+
+      <div id="subjectWrap" style="display:none">
+        <label>Subjects you are interested in (select one or more)</label>
+        <div class="checks" id="subjectList"></div>
+      </div>
+
+      <div class="err" id="error"></div>
+      <br>
+      <button type="submit" class="btn">Submit</button>
+    </form>
+    <div class="msg" id="success">Thank you! Your trial class request has been submitted. We will contact you soon. ☀️</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>We would love to hear from you.</p>
+  <div class="contact-btns">
+    <a class="btn" href="mailto:anjanamalhotra16@gmail.com">✉️ Email</a>
+    <a class="btn" href="https://maps.app.goo.gl/jcTT8rNLiugMzuDj6" target="_blank" rel="noopener">📍 Address</a>
+  </div>
+</section>
+
+<footer>© Rise and Shine Academy · Learn Today. Lead Tomorrow.</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
